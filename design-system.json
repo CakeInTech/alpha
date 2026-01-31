@@ -1,0 +1,149 @@
+{
+  "designSystem": {
+    "name": "DelivedgeStyle",
+    "theme": {
+      "mode": "light",
+      "primaryColor": "#1A3A5B",
+      "secondaryColor": "#2ECDC4",
+      "accentColor": "#F7882F",
+      "backgroundColor": "#F8F8F8",
+      "textColorPrimary": "#1A3A5B",
+      "textColorSecondary": "#4A4A4A",
+      "borderRadius": "9999px",
+      "shadows": {
+        "soft": "0px 4px 12px rgba(26,58,91,0.08)",
+        "medium": "0px 6px 20px rgba(26,58,91,0.12)"
+      }
+    },
+    "typography": {
+      "fontFamily": "Inter, Helvetica, Arial, sans-serif",
+      "headingWeight": 800,
+      "subHeadingWeight": 700,
+      "bodyWeight": 400,
+      "headingSpacing": "-0.02em",
+      "uppercaseEmphasis": true,
+      "sizes": {
+        "hero": "72px",
+        "h1": "56px",
+        "h2": "40px",
+        "h3": "28px",
+        "body": "18px",
+        "small": "14px"
+      }
+    },
+    "layout": {
+      "grid": {
+        "columns": 12,
+        "gutter": "32px",
+        "maxWidth": "1440px"
+      },
+      "sections": {
+        "header": {
+          "height": "80px",
+          "background": "#FFFFFF",
+          "alignment": "center",
+          "navSpacing": "32px"
+        },
+        "hero": {
+          "layout": "split",
+          "textAlign": "left",
+          "imagePosition": "right",
+          "padding": "80px 120px",
+          "contentWidth": "50%"
+        },
+        "footer": {
+          "background": "#FFFFFF",
+          "padding": "60px 120px"
+        }
+      }
+    },
+    "buttons": {
+      "primary": {
+        "background": "#1A3A5B",
+        "textColor": "#FFFFFF",
+        "fontWeight": 600,
+        "borderRadius": "9999px",
+        "padding": "14px 28px",
+        "hoverEffect": {
+          "background": "#2ECDC4",
+          "shadow": "0 6px 16px rgba(26,58,91,0.3)"
+        }
+      },
+      "secondary": {
+        "background": "#2ECDC4",
+        "textColor": "#1A3A5B",
+        "borderRadius": "9999px",
+        "padding": "14px 28px"
+      }
+    },
+    "icons": {
+      "style": "outlined",
+      "color": "#1A3A5B",
+      "size": "20px",
+      "useIn": ["buttons", "badges", "navigation"]
+    },
+    "badges": {
+      "shape": "pill",
+      "color": "#F7882F",
+      "textColor": "#FFFFFF",
+      "fontWeight": 600
+    },
+    "imageStyle": {
+      "aspectRatio": "16:9",
+      "cornerRadius": "16px",
+      "alignment": "right",
+      "captionStyle": "minimal"
+    },
+    "animation": {
+      "type": "fade-slide",
+      "duration": "0.6s",
+      "easing": "ease-in-out"
+    },
+    "components": {
+      "navbar": {
+        "layout": "horizontal",
+        "alignment": "center",
+        "menuSpacing": "40px",
+        "ctaButton": "primary"
+      },
+      "heroSection": {
+        "headlineStyle": {
+          "fontWeight": 900,
+          "colorHighlight": "#F7882F"
+        },
+        "subtextStyle": {
+          "fontSize": "18px",
+          "lineHeight": "1.6",
+          "maxWidth": "600px"
+        },
+        "ctaButton": "primary",
+        "visualElement": "image"
+      },
+      "statsWidget": {
+        "layout": "horizontal",
+        "iconSize": "40px",
+        "textWeight": 600,
+        "badgeColor": "#F7882F"
+      },
+      "carouselNavigation": {
+        "buttons": "circular",
+        "alignment": "center",
+        "indicatorColor": "#1A3A5B",
+        "activeColor": "#2ECDC4"
+      }
+    },
+    "visualLanguage": {
+      "style": "modern",
+      "mood": "professional, confident, energetic",
+      "keyCharacteristics": [
+        "bold typography",
+        "clean spacing",
+        "high contrast headlines",
+        "teal and orange accent colors for emphasis",
+        "rounded UI elements",
+        "minimalist off-white background",
+        "hero split layout with strong imagery"
+      ]
+    }
+  }
+}
